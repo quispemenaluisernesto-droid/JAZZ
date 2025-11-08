@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Jazz 🌻(TOCA EL GIRASOL)</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom, #fffde7, #fff59d);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Comic Sans MS", cursive;
+    overflow: hidden;
+  }
+
+  /* 🌻 Girasol centrado */
+  .girasol {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin-top: 20px;
+  }
+
+  /* pétalos */
+  .petalo {
+    position: absolute;
+    width: 60px;
+    height: 90px;
+    background: radial-gradient(circle at 30% 30%, #ffeb3b, #fbc02d);
+    border-radius: 30px 30px 0 0;
+    transform-origin: bottom center;
+    top: 10px;
+    left: 45px;
+  }
+
+  .petalo:nth-child(1) { transform: rotate(0deg); }
+  .petalo:nth-child(2) { transform: rotate(30deg); }
+  .petalo:nth-child(3) { transform: rotate(60deg); }
+  .petalo:nth-child(4) { transform: rotate(90deg); }
+  .petalo:nth-child(5) { transform: rotate(120deg); }
+  .petalo:nth-child(6) { transform: rotate(150deg); }
+  .petalo:nth-child(7) { transform: rotate(180deg); }
+  .petalo:nth-child(8) { transform: rotate(210deg); }
+  .petalo:nth-child(9) { transform: rotate(240deg); }
+  .petalo:nth-child(10) { transform: rotate(270deg); }
+  .petalo:nth-child(11) { transform: rotate(300deg); }
+  .petalo:nth-child(12) { transform: rotate(330deg); }
+
+  /* centro del girasol */
+  .centro {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    width: 70px;
+    height: 70px;
+    background: radial-gradient(circle, #5d4037 30%, #3e2723 70%);
+    border-radius: 50%;
+    box-shadow: 0 0 15px #8d6e63 inset;
+    z-index: 2;
+  }
+
+  /* tallo */
+  .tallo {
+    width: 10px;
+    height: 120px;
+    background: #388e3c;
+    margin-top: -5px;
+    border-radius: 5px;
+  }
+
+  /* texto */
+  h1 {
+    position: absolute;
+    top: 22%;
+    text-align: center;
+    color: #5d4037;
+    font-size: 1.8em;
+    padding: 0 20px;
+    animation: aparecer 2s ease;
+  }
+
+  @keyframes aparecer {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* firma */
+  .firma {
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+    font-size: 1em;
+    color: #6d4c41;
+  }
+
+  /* animación suave */
+  .girasol {
+    animation: balanceo 3s ease-in-out infinite alternate;
+  }
+
+  @keyframes balanceo {
+    from { transform: rotate(-2deg); }
+    to { transform: rotate(2deg); }
+  }
+</style>
+</head>
+
+<body>
+  <h1>Jazz, eres la mejor amiga del mundo muchas gracias por aguantarme, no pude haber tenido una mejor amiga       💛
+  
+</h1> <h1>
+  </h1>
+
+  <div class="girasol">
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="petalo"></div>
+    <div class="centro"></div>
+    <div class="hoja izq"></div>
+    <div class="hoja der"></div>
+  </div>
+
+  <div class="tallo"></div>
+
+  <div class="firma">De Luis 💛</div>
+
+  <!-- 🎵 Música de fondo en la misma carpeta -->
+<audio id="musica" autoplay loop>
+  <source src="cuenta_conmigo.mp3" type="audio/mpeg">
+  Tu navegador no soporta audio.
+</audio>
+
+  <script>
+    // Para que la música empiece en celulares al tocar la pantalla
+    document.body.addEventListener("click", () => {
+      const musica = document.getElementById("musica");
+      if (musica.paused) musica.play();
+    });
+  </script>
+</body>
+</html>
+
